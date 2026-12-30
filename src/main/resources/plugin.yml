@@ -1,0 +1,13 @@
+name: ItemCooldown
+version: '1.1'
+main: ru.saratori.cooldown.CooldownPlugin
+api-version: '1.21'
+commands:
+  cd:
+    description: Кулдауны предметов
+    aliases: [cooldown]
+    permission: itemcooldown.admin
+    usage: "/cd gui | set | remove | list | reload"
+permissions:
+  itemcooldown.admin:
+    default: op

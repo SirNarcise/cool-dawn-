@@ -1,0 +1,14 @@
+# Кулдауны удобнее настраивать в игре: /cd
+# when: use (ПКМ), attack (удар), shoot (бросок, выстрел), consume (еда, зелье, тотем)
+message: "Перезарядка: %s с"
+# true: один игрок использовал предмет, и он перезаряжается у всех на сервере
+# false: у каждого игрока своя перезарядка
+shared: true
+default-seconds: 5        # для предмета, добавленного через меню
+items:
+  minecraft:ender_pearl:
+    seconds: 15
+    when: shoot
+  minecraft:enchanted_golden_apple:
+    seconds: 60
+    when: consume
